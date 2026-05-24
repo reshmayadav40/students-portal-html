@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Grades - Student Profile & Course Portal</title>
+</head>
+<body>
+
+    <!-- Header containing title and navigation -->
+    <header>
+        <h1>My Academic Grades</h1>
+        <p>Review your grades, credit values, and status remarks for each of the enrolled courses this semester.</p>
+        
+        <hr>
+        
+        <!-- Navigation Menu -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><strong>Grades Table</strong> (Current Page)</li>
+                <li><a href="feedback.html">Feedback Form</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content Section -->
+    <main>
+        
+        <!-- Grades Table Section -->
+        <section>
+            <h2>Fall Semester Grade Report</h2>
+            <p>Here is the official grade breakdown for the current semester:</p>
+            
+            <!-- Table structure as required by the specifications, including caption and scope attributes -->
+            <table border="1" cellpadding="8" cellspacing="0">
+                <caption><strong>Grade Report - Fall Term 2026</strong></caption>
+                
+                <!-- Table Header -->
+                <thead>
+                    <tr>
+                        <th scope="col">Course Name</th>
+                        <th scope="col">Credits</th>
+                        <th scope="col">Grade</th>
+                        <th scope="col">Remarks</th>
+                    </tr>
+                </thead>
+                
+                <!-- Table Body -->
+                <tbody>
+                    <tr>
+                        <th scope="row">HTML Fundamentals</th>
+                        <td>3</td>
+                        <td>A+</td>
+                        <td>Outstanding performance, excellent assignment submissions.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">CSS Basics</th>
+                        <td>3</td>
+                        <td>A</td>
+                        <td>Excellent structural understanding and design eye.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">JavaScript Essentials</th>
+                        <td>4</td>
+                        <td>A-</td>
+                        <td>Strong algorithm design, minor errors in asynchronous tasks.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Database Management</th>
+                        <td>4</td>
+                        <td>B+</td>
+                        <td>Good database design principles and query writing.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Web Development Project</th>
+                        <td>4</td>
+                        <td>A</td>
+                        <td>Very cohesive project building and database API integration.</td>
+                    </tr>
+                </tbody>
+
+                <!-- Table Footer -->
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total Credits</th>
+                        <!-- Spanning other columns to correctly summarize credits and structure -->
+                        <td colspan="3"><strong>18 Credits</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <br>
+        
+        <!-- Grading Scale Legend for information integrity -->
+        <section>
+            <h3>Grading Scale Reference</h3>
+            <ul>
+                <li><strong>A+ / A / A-</strong>: Excellent (GPA 3.7 - 4.0)</li>
+                <li><strong>B+ / B / B-</strong>: Above Average (GPA 3.0 - 3.3)</li>
+                <li><strong>C+ / C</strong>: Average (GPA 2.0 - 2.7)</li>
+                <li><strong>D</strong>: Passing (GPA 1.0)</li>
+                <li><strong>F</strong>: Fail (GPA 0.0)</li>
+            </ul>
+        </section>
+
+        <br>
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Student Profile &amp; Course Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

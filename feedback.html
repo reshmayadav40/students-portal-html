@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Feedback - Student Profile & Course Portal</title>
+</head>
+<body>
+
+    <!-- Header containing title and navigation -->
+    <header>
+        <h1>Academic &amp; Course Feedback Form</h1>
+        <p>Please share your learning experience and suggestions. Your feedback helps us refine course contents and delivery methods.</p>
+        
+        <hr>
+        
+        <!-- Navigation Menu -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="grades.html">Grades Table</a></li>
+                <li><strong>Feedback Form</strong> (Current Page)</li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content Section -->
+    <main>
+        <section>
+            <h2>Student Feedback Submission</h2>
+            <p>All fields marked with an asterisk (<span style="color: red;">*</span>) are recommended to be filled out.</p>
+            
+            <!-- Form element with specified action and method -->
+            <form action="#" method="post">
+                
+                <!-- Student Name Field -->
+                <p>
+                    <label for="student-name">Full Name: <span style="color: red;">*</span></label><br>
+                    <input type="text" id="student-name" name="studentName" placeholder="Enter your full name" required>
+                </p>
+
+                <!-- Email Address Field -->
+                <p>
+                    <label for="student-email">Email Address: <span style="color: red;">*</span></label><br>
+                    <input type="email" id="student-email" name="studentEmail" placeholder="Enter your academic email" required>
+                </p>
+
+                <!-- Gender Radio Buttons -->
+                <fieldset>
+                    <legend>Gender: <span style="color: red;">*</span></legend>
+                    <p>
+                        <input type="radio" id="gender-male" name="gender" value="male" required>
+                        <label for="gender-male">Male</label>
+                        <br>
+                        <input type="radio" id="gender-female" name="gender" value="female">
+                        <label for="gender-female">Female</label>
+                        <br>
+                        <input type="radio" id="gender-other" name="gender" value="other">
+                        <label for="gender-other">Other / Prefer not to say</label>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Course Selection Dropdown -->
+                <p>
+                    <label for="course-select">Select Course: <span style="color: red;">*</span></label><br>
+                    <select id="course-select" name="courseSelected" required>
+                        <option value="" disabled selected>-- Choose an enrolled course --</option>
+                        <option value="html-fundamentals">HTML Fundamentals</option>
+                        <option value="css-basics">CSS Basics</option>
+                        <option value="javascript-essentials">JavaScript Essentials</option>
+                        <option value="database-management">Database Management</option>
+                        <option value="web-development-project">Web Development Project</option>
+                    </select>
+                </p>
+
+                <!-- Feedback Category Dropdown -->
+                <p>
+                    <label for="category-select">Feedback Category: <span style="color: red;">*</span></label><br>
+                    <select id="category-select" name="feedbackCategory" required>
+                        <option value="" disabled selected>-- Choose category --</option>
+                        <option value="course-content">Course Content / Syllabus</option>
+                        <option value="instructor-delivery">Instructor's Teaching Quality</option>
+                        <option value="lab-assignments">Lab Work &amp; Assignments</option>
+                        <option value="portal-functionality">Portal / Platform Usability</option>
+                        <option value="other-queries">General Academic Queries</option>
+                    </select>
+                </p>
+
+                <!-- Satisfaction Level Dropdown -->
+                <p>
+                    <label for="satisfaction-select">Satisfaction Level: <span style="color: red;">*</span></label><br>
+                    <select id="satisfaction-select" name="satisfactionLevel" required>
+                        <option value="" disabled selected>-- Choose level --</option>
+                        <option value="excellent">Excellent</option>
+                        <option value="very-good">Very Good</option>
+                        <option value="good">Good</option>
+                        <option value="average">Average</option>
+                        <option value="poor">Poor</option>
+                    </select>
+                </p>
+
+                <!-- Interests Checkboxes -->
+                <fieldset>
+                    <legend>Areas of Academic Interest (Select all that apply):</legend>
+                    <p>
+                        <input type="checkbox" id="interest-frontend" name="interests" value="frontend">
+                        <label for="interest-frontend">Frontend Development (HTML, CSS, JS)</label>
+                        <br>
+                        <input type="checkbox" id="interest-backend" name="interests" value="backend">
+                        <label for="interest-backend">Backend Systems &amp; APIs</label>
+                        <br>
+                        <input type="checkbox" id="interest-db" name="interests" value="database">
+                        <label for="interest-db">Database Design &amp; Optimization</label>
+                        <br>
+                        <input type="checkbox" id="interest-uiux" name="interests" value="uiux">
+                        <label for="interest-uiux">UI/UX Design &amp; Prototyping</label>
+                        <br>
+                        <input type="checkbox" id="interest-mobile" name="interests" value="mobile">
+                        <label for="interest-mobile">Mobile Application Engineering</label>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Feedback Message Textarea -->
+                <p>
+                    <label for="feedback-message">Detailed Comments / Feedback: <span style="color: red;">*</span></label><br>
+                    <textarea id="feedback-message" name="feedbackMessage" rows="6" cols="60" placeholder="Please type your feedback details here... (maximum 500 characters)" required></textarea>
+                </p>
+
+                <!-- Submit and Reset Buttons -->
+                <p>
+                    <button type="submit">Submit Feedback</button>
+                    &nbsp;&nbsp;
+                    <button type="reset">Reset Form</button>
+                </p>
+
+            </form>
+        </section>
+        
+        <br>
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Student Profile &amp; Course Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
